@@ -10,7 +10,6 @@ import '../models/doctor.dart';
 import 'doctor_detail_screen.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import '../widgets/app_back_button.dart';
-import '../widgets/notification_bell.dart';
 
 class DoctorListScreen extends StatefulWidget {
   // The department the patient picked (live data from the admin side).

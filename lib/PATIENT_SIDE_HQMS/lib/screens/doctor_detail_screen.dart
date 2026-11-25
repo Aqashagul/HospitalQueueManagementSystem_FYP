@@ -14,10 +14,9 @@ import '../widgets/about_doctor_card.dart';
 import '../widgets/join_queue_dialog.dart';
 import '../models/doctor.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
-import '../widgets/notification_bell.dart';
 import '../widgets/app_back_button.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:shared_preferences/shared_preferences.dart';
+
 
 
 class DoctorDetailScreen extends StatefulWidget {

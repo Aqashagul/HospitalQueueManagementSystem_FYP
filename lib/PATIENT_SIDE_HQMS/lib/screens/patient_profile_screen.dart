@@ -9,7 +9,6 @@ import '../utils/app_theme.dart';
 import '../widgets/app_bottom_nav.dart';
 import '../widgets/background_blobs.dart';
 import '../widgets/premium_button.dart';
-import 'welcome_screen.dart';
 import 'terms_conditions_screen.dart';
 import '../widgets/page_top_bar.dart';
 import 'package:queue_management_system/PATIENT_SIDE_HQMS/lib/screens/queue_service.dart';
